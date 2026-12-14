@@ -15,16 +15,8 @@ cd ${BBSHOME}/pttbbs
 ## if some bugs in new distro version, workaround here may be enabled:
 git apply /tmp/patches/*.patch
 
-cd ${BBSHOME}/pttbbs/common
-make
-
-cd ${BBSHOME}/pttbbs/mbbsd
-make
-
-cd ${BBSHOME}/pttbbs/util
-make
-
 cd ${BBSHOME}/pttbbs
+make
 make install
 
 ## install logind for enabling websocket feature
